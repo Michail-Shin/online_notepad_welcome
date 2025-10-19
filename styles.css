@@ -1,0 +1,57 @@
+/* Global Reset & Font */
+body, html {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #7C6424, #9E7B10);
+    color: #FFFFFF;
+    text-align: center;
+}
+
+/* Container */
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* Header & Footer */
+header, footer {
+    padding: 20px 0;
+}
+
+/* Main Title (h1) */
+h1 {
+    color: #FBCE40; /* Bright Sun for emphasis */
+}
+
+/* Content Sections */
+.content section {
+    background-color: rgba(12, 9, 5, 0.6); /* Eternity (#0C0905) with transparency */
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Subtitles (h2) */
+h2 {
+    color: #FBCE40; /* Bright Sun for subtitles */
+}
+
+/* Paragraphs */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Images */
+img {
+    width: 100%; 
+    height: auto;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.special {
+    text-align: left;
+}
